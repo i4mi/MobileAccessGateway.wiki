@@ -3,17 +3,26 @@ https://meet.google.com/met-whzc-qwi, by phone: ‪(CH) +41 43 430 94 54‬ PIN:
 
 **Agenda 5.2.2024, 09.00**
 - Introduction
+  Participants: Leonardo, Florian, Alexander, Stefano, Dmytro, Oliver
 - Open PR / Issues
+  - Add documentation that the container is published [#132](https://github.com/i4mi/MobileAccessGateway/issues/132)
 - Release Plan 
 - Topics Post:
   - How do we handle PRs in a beneficial and timely manner (Gentle reminder that we still have an open PR from December. Is there something we need to do to make that PR ready to merge?)
+    - we try to handle them in a timely manner    
   - How do we handle small and medium features? To a large extent, this relies a lot on the PR process so that we can contribute quickly.
+    - work in branches, a pull-request will be rebased on master, we configure this in github, for future pr's unit tests are required for the  back-end
   - We need to agree on a minimal versioning approach
+    - move to a semantic versioning (mayor, minor, patch) approach
   - We think github PR comments, issues, and discussions should be enough for managing communication on given topics.
   - We need to discuss maybe in more details our expectations and commitment on things like testing, documentation, and logging.
+    - remove console.log entries, only sensitive data in debug level
   - We have been identifying and analyzing features we need to implement. We will share this. We hope to have a slide deck to share by end of day on Tuesday.
   - We have some suggestions big and small on some improvements we think should be considered.
   - We also have some potentially radical ideas to discuss if tight collaboration is not as easy as we thought.
 - AOB
 
- 
+Discussion:
+- Separate gui / backend in two separate projects, that the backend could be run without the frontened
+- Injecting of path of client certificate, password through client certificates (work from Post).
+  
