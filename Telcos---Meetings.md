@@ -1,11 +1,30 @@
 Every Wednesday on the first on month we do a short coordination call for the Mobile Access Gateway with Google Meet at 9am (Zurich Time):
 https://meet.google.com/met-whzc-qwi, by phone: ‪(CH) +41 43 430 94 54‬ PIN: ‪590 884 665‬#, additional numbers: https://tel.meet/met-whzc-qwi?pin=1939660559668
 
-**Agenda 3.4.2024, 09.00**
+**Agenda 15.5.2024, 09.00**
 - Introduction
 - Participants
 - Open PR / Issues  
 - Release Plan 
+
+**Agenda 3.4.2024, 09.00**
+- Introduction
+- Participants
+  - BFH: Alexander
+  - adesso: Dmytro, Benjamin
+  - Post: Stefano, Luis, Bas
+  - ahdis: Quentin, Oliver
+- Open PR / Issues
+  - Stefano [PR Patient contact phone](https://github.com/i4mi/MobileAccessGateway/pull/138)
+  - Post will add PR for integration testing
+  - Support for TraceContext/ID (see also: https://fhir.ch/ig/ch-epr-mhealth/tracecontext.html, husky has a preliminary [implementation](https://github.com/project-husky/husky/blob/develop/husky-communication/husky-communication-gen/src/main/java/org/projecthusky/communication/utils/Traceparent.java))
+  - Define common way using Log Level
+      Debug / Trace: all request / response
+      Info / Error / Warning: no PHI  
+  - Status HPD module: No implementation of HPD or mCSD yet
+- Release Plan 
+- Next Meeting 15.5 09.00 (1.5 public holiday, 5.6 IHE Connectathon) 
+- AOB
 
 **Protocol 6.3.2024, 09.00**
 - Introduction
