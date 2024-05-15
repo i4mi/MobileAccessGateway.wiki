@@ -1,11 +1,24 @@
 Every Wednesday on the first on month we do a short coordination call for the Mobile Access Gateway with Google Meet at 9am (Zurich Time):
 https://meet.google.com/met-whzc-qwi, by phone: ‪(CH) +41 43 430 94 54‬ PIN: ‪590 884 665‬#, additional numbers: https://tel.meet/met-whzc-qwi?pin=1939660559668
 
-**Agenda 15.5.2024, 09.00**
+**Agenda 7.7.2024, 09.00**
 - Introduction
 - Participants
 - Open PR / Issues  
 - Release Plan 
+
+**Agenda 15.5.2024, 09.00**
+- Introduction
+- Participants
+  - adesso: Dmytro
+  - Post: Luis, Leonardo
+  - ahdis: Oliver
+- Open PR / Issues  
+  - ahdis: multiple IdP integration (trustId) release with v070
+  - post: fork of mobile access gateway on [github](https://github.com/swisspost/MobileAccessGateway) for collaboration
+  - discussion about mapping between xds and mhd: see issue [#123](https://github.com/i4mi/MobileAccessGateway/issues/123)
+- Release Plan 
+  - Discussion for participating at the connectathon 
 
 **Agenda 3.4.2024, 09.00**
 - Introduction
