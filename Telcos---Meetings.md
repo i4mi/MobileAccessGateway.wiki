@@ -1,16 +1,22 @@
 Every Wednesday on the first on month we do a short coordination call for the Mobile Access Gateway with Google Meet at 9am (Zurich Time):
 https://meet.google.com/met-whzc-qwi, by phone: ‪(CH) +41 43 430 94 54‬ PIN: ‪590 884 665‬#, additional numbers: https://tel.meet/met-whzc-qwi?pin=1939660559668
 
-**Agenda 7.8.2024, 09.00**
+**Agenda 7.8.2024, 09.00** (Could be moved potentially a week later)
 - Introduction
 - Participants
 - Open PR / Issues  
 - Release Plan 
 
 **Agenda 3.7.2024, 09.00**
-- Introduction
 - Participants
-- Open PR / Issues  
+    - Bas van Drongelen, Dmytro Rud, Hamdi Hagberg, leonardo staffolani, Luís de Sousa, Oliver Egger, Quentin Ligier, Stefano Limonta
+- Open PR / Issues
+    - QL will review PR's
+    - OE will follow un on IHE ITI MHD PR https://github.com/IHE/ITI.MHD/pull/234
+- Opcoming Projectathon  
+    - Post: Will come with the Mobile Access Gateway with a UI to test it to against it (intermediate layer) for MHD
+    - ahdis: Plain Mobile Access Gateway for testing
+    - Continue discussion in August and schedule a separate meeting in September
 - Release Plan 
 
 **Agenda 15.5.2024, 09.00**
