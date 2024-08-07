@@ -6,6 +6,7 @@ https://meet.google.com/met-whzc-qwi, by phone: ‪(CH) +41 43 430 94 54‬ PIN:
 - Participants
 - Open PR / Issues  
 - Release Plan 
+- Next meeting 4.9, 09.00
 
 **Agenda 3.7.2024, 09.00**
 - Participants
