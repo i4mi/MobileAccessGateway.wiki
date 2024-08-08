@@ -3,9 +3,12 @@ https://meet.google.com/met-whzc-qwi, by phone: ‪(CH) +41 43 430 94 54‬ PIN:
 
 **Agenda 7.8.2024, 09.00** (Could be moved potentially a week later)
 - Introduction
-- Participants
-- Open PR / Issues  
-- Release Plan 
+- Participants: 
+    Dmytro Rud, Leonardo Staffolani, Luís de Sousa, Oliver Egger, Quentin Ligier, Sabrina Vivien Küffer, Stefano Limonta
+- Open PR / Issues
+    see Issues  
+- Release Plan
+    version for projectathon 
 - Next meeting 4.9, 09.00
 
 **Agenda 3.7.2024, 09.00**
