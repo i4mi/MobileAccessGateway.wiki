@@ -3,8 +3,9 @@ https://meet.google.com/met-whzc-qwi, by phone: ‪(CH) +41 43 430 94 54‬ PIN:
 
 ** Agenda 5.2.2025, 09.00 **
 - Introduction
+- Participants: Oliver Egger, Luis de Soiusa
 - Experience with Release 1.0.0?
-- Switch meeting rhythm to quaterly?
+- Hold off further meetings until new requests / usage please contact Oliver
 
 **Agenda 6.11.2024, 09.00**
 - Introduction
