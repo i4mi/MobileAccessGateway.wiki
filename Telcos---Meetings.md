@@ -1,7 +1,4 @@
-Every Wednesday on the first on month we do a short coordination call for the Mobile Access Gateway with Google Meet at 9am (Zurich Time):
-https://meet.google.com/met-whzc-qwi, by phone: ‪(CH) +41 43 430 94 54‬ PIN: ‪590 884 665‬#, additional numbers: https://tel.meet/met-whzc-qwi?pin=1939660559668
-
-**Agenda 5.2.2025, 09.00 **
+**Agenda 5.2.2025, 09.00**
 - Introduction
 - Participants: Oliver Egger, Luis de Soiusa
 - Experience with Release 1.0.0?
